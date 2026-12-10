@@ -4,21 +4,21 @@ Pagina web tematica de Path of Exile 2 construida passo a passo para praticar HT
 
 ## Briefing Rapido
 
-- **Objetivo:** Reunir em uma unica pagina rapida e responsiva as novidades de Path of Exile 2, um contador regressivo para a proxima liga/evento, destaque das classes novas com link para video oficial e um seletor de builds integrado ao Maxroll.
+- **Objetivo:** Reunir em uma unica pagina rapida e responsiva as classes novas da versao 1.0 (**Duelist** e **Shadow**) em primeiro plano com trailers oficiais rodando, contador regressivo para o lancamento de **11/12/2026**, aba de **Perdiveis da Campanha (Atos 1-6)**, seletor de builds no **Maxroll** e resumo da liga **Conquerors of Wraeclast**.
 - **Publico-alvo:** Jogadores de Path of Exile 2 que buscam informacao rapida em desktop e celular.
-- **Referencia de inspiracao:** Wraeclast Hub (criado por um amigo), reinterpretado com identidade e estrutura proprias.
+- **Referencia de inspiracao:** Wraeclast Hub (criado por um amigo), reinterpretado com identidade propria em tons de sangue e preto.
 
 ## Estrutura do Projeto
 
-- `index.html`: Esqueleto semantico HTML5 e metadados de SEO/Open Graph.
-- `css/style.css`: Variaveis em `:root`, reset CSS, layout Mobile-First, Flexbox e Grid.
-- `js/main.js`: Logica do contador regressivo em tempo real e filtro de builds para o Maxroll.
+- `index.html`: Esqueleto semantico HTML5, players oficiais incorporados e sistema de 4 abas (`role="tablist"`).
+- `css/style.css`: Variaveis em `:root` (Sangue & Preto), reset CSS, layout Mobile-First, Flexbox e Grid responsivo.
+- `js/main.js`: Alternancia acessivel das abas (Camada 3) e, na Camada 4, contador ao vivo, `localStorage` nos perdiveis e filtro de builds.
 - `assets/images/`: Imagens otimizadas do projeto (`hero-blood-sanctum.webp` em `.webp`).
 
 ## Progresso das Camadas
 
 - [x] **Camada 1:** HTML5 Semantico (Esqueleto, acessibilidade basica e SEO)
-- [x] **Camada 2:** CSS3 Base, Design System (`:root` Sangue & Preto), Header e Hero Mobile-First (em teste)
-- [ ] **Camada 3:** Secoes e Layouts (Flexbox e Grid para Classes, Seletor de Builds e Noticias)
-- [ ] **Camada 4:** JavaScript Pontual (Countdown ao vivo e Seletor de Builds)
+- [x] **Camada 2:** CSS3 Base, Design System (`:root` Sangue & Preto), Header e Hero Mobile-First
+- [x] **Camada 3:** Hero Compacto 1.0 (11/12), Videos Oficiais em Primeiro Plano e Abas com Perdiveis, Builds e Liga (em teste)
+- [ ] **Camada 4:** JavaScript Completo (Countdown ao vivo 11/12, persistencia em `localStorage` nos Perdiveis e Filtro de Builds)
 - [ ] **QA e Deploy:** Lighthouse, testes em viewports e publicacao (Cloudflare Pages / Vercel)

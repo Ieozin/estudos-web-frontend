@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Exile Hub PoE 2 - Contador, Classes, Builds e Noticias</title>
-  <meta name="description" content="Acompanhe a contagem regressiva da proxima liga de Path of Exile 2, conheca as novas classes com videos oficiais, filtre builds no Maxroll e confira as ultimas noticias.">
+  <title>Exile Hub PoE 2 // 1.0 - Classes Novas, Perdiveis, Builds e Liga</title>
+  <meta name="description" content="Hub de lancamento de Path of Exile 2 1.0 (11 de Dezembro): videos oficiais de Duelist e Shadow, checklist de perdiveis da campanha, builds no Maxroll e Conquerors of Wraeclast.">
 
   <!-- Open Graph basico para compartilhamento em redes sociais e Discord -->
-  <meta property="og:title" content="Exile Hub PoE 2 - Contador, Classes, Builds e Noticias">
-  <meta property="og:description" content="Contador da nova liga, guia das classes jogaveis, seletor de builds para o Maxroll e noticias de Path of Exile 2.">
+  <meta property="og:title" content="Exile Hub PoE 2 // 1.0 - Lancamento em 11 de Dezembro">
+  <meta property="og:description" content="Videos oficiais de Duelist e Shadow rodando em primeiro plano, checklist de perdiveis dos Atos 1-6, seletor de builds no Maxroll e novidades do 1.0.">
   <meta property="og:type" content="website">
 
   <!-- Favicon minimalista em SVG inline (sem requisicao extra e sem 404) -->
@@ -22,234 +22,662 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Cabecalho principal com marca e navegacao por ancoras -->
+  <!-- Cabecalho fixo compacto com atalhos que alternam diretamente entre as abas -->
   <header class="site-header">
     <div class="container header-content">
-      <a href="#topo" class="brand-logo">Exile Hub <span>PoE 2</span></a>
+      <a href="#topo" class="brand-logo">Exile Hub <span>PoE 2 // 1.0</span></a>
 
       <nav class="main-nav" aria-label="Navegacao principal">
         <ul class="nav-list">
-          <li><a href="#contador">Contador</a></li>
-          <li><a href="#classes">Classes</a></li>
-          <li><a href="#builds">Builds</a></li>
-          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#hub-workspace" data-tab-link="panel-classes">Classes 1.0</a></li>
+          <li><a href="#hub-workspace" data-tab-link="panel-perdiveis">Perdiveis</a></li>
+          <li><a href="#hub-workspace" data-tab-link="panel-builds">Builds</a></li>
+          <li><a href="#hub-workspace" data-tab-link="panel-liga">Liga 1.0</a></li>
+          <li>
+            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="nav-cta">
+              Maxroll 1.0
+            </a>
+          </li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="topo">
-    <!-- Secao 1: Hero com Contador Regressivo -->
-    <section id="contador" class="hero-section" aria-labelledby="hero-title">
-      <div class="container hero-content">
-        <p class="hero-eyebrow">Path of Exile 2 - Preparacao para o Proximo Evento</p>
-        <h1 id="hero-title">Contagem Regressiva para a Nova Liga de Wraeclast</h1>
-        <p class="hero-subtitle">
-          Organize sua build antes do lancamento, assista aos showcases oficiais das classes e acompanhe os patch notes sem ruido.
-        </p>
-
-        <div class="countdown-box" role="timer" aria-live="polite" aria-label="Tempo restante para o evento">
-          <div class="countdown-item">
-            <span id="days" class="countdown-number">14</span>
-            <span class="countdown-label">Dias</span>
-          </div>
-          <div class="countdown-item">
-            <span id="hours" class="countdown-number">08</span>
-            <span class="countdown-label">Horas</span>
-          </div>
-          <div class="countdown-item">
-            <span id="minutes" class="countdown-number">42</span>
-            <span class="countdown-label">Minutos</span>
-          </div>
-          <div class="countdown-item">
-            <span id="seconds" class="countdown-number">19</span>
-            <span class="countdown-label">Segundos</span>
-          </div>
+    <!-- Hero compacto: mantem o contador de 11/12 visivel e puxa as classes novas para o primeiro plano -->
+    <section id="contador" class="hero-section hero-compact" aria-labelledby="hero-title">
+      <div class="container hero-split">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">Lancamento Oficial 1.0 // Conquerors of Wraeclast (Free-to-Play)</p>
+          <h1 id="hero-title">Path of Exile 2: Versao 1.0 Chega em 11 de Dezembro</h1>
+          <p class="hero-meta">
+            <span>Lancamento: <time datetime="2026-12-11T16:00:00-03:00">11 Dez 2026 as 16:00 BRT</time></span>
+            <span aria-hidden="true">|</span>
+            <span>Pre-load / Manutencao: 04:00 BRT</span>
+          </p>
         </div>
 
-        <p class="countdown-target">
-          Inicio previsto: <time datetime="2027-01-15T16:00:00-03:00">15 de Janeiro de 2027, as 16:00 (BRT)</time>
-        </p>
-
-        <div class="hero-actions">
-          <a href="#classes" class="btn btn-primary">Ver Classes Novas</a>
-          <a href="#builds" class="btn btn-secondary">Escolher Build</a>
+        <div class="countdown-wrapper">
+          <div id="countdown-box" class="countdown-box" data-target="2026-12-11T16:00:00-03:00" role="timer" aria-live="polite" aria-label="Tempo restante para Path of Exile 2 1.0">
+            <div class="countdown-item">
+              <span id="days" class="countdown-number">01</span>
+              <span class="countdown-label">Dias</span>
+            </div>
+            <div class="countdown-item">
+              <span id="hours" class="countdown-number">02</span>
+              <span class="countdown-label">Horas</span>
+            </div>
+            <div class="countdown-item">
+              <span id="minutes" class="countdown-number">14</span>
+              <span class="countdown-label">Min</span>
+            </div>
+            <div class="countdown-item">
+              <span id="seconds" class="countdown-number">00</span>
+              <span class="countdown-label">Seg</span>
+            </div>
+          </div>
+          <p class="countdown-note">Inicio simultaneo global (11:00 PST / 19:00 UTC)</p>
         </div>
       </div>
     </section>
 
-    <!-- Secao 2: Classes Novas / Jogaveis com Video Oficial -->
-    <section id="classes" class="classes-section" aria-labelledby="classes-title">
+    <!-- Area principal com Abas: Classes Novas (primeiro plano), Perdiveis, Builds e Liga 1.0 -->
+    <section id="hub-workspace" class="hub-workspace" aria-label="Conteudo principal de Path of Exile 2">
       <div class="container">
-        <header class="section-header">
-          <h2 id="classes-title">Classes em Destaque</h2>
-          <p>Conheca o estilo de combate de cada classe e confira a apresentacao oficial da Grinding Gear Games.</p>
-        </header>
-
-        <div class="classes-grid">
-          <article class="class-card">
-            <span class="class-tag">Destreza / Inteligencia</span>
-            <h3>Monk (Monge)</h3>
-            <p>
-              Especialista em combate corpo a corpo agil com bastoes (Quarterstaves), combinando golpes elementais de gelo, raio e alta mobilidade.
-            </p>
-            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Monk+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
-              Assistir video oficial
-            </a>
-          </article>
-
-          <article class="class-card">
-            <span class="class-tag">Inteligencia</span>
-            <h3>Sorceress (Feiticeira)</h3>
-            <p>
-              Focada em magias elementais puras de fogo, gelo e raio, permitindo encadear habilidades de controle de grupo e dano em area.
-            </p>
-            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Sorceress+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
-              Assistir video oficial
-            </a>
-          </article>
-
-          <article class="class-card">
-            <span class="class-tag">Forca / Destreza</span>
-            <h3>Mercenary (Mercenario)</h3>
-            <p>
-              Classe tatica armada com bestas (Crossbows) e tipos variados de municao, oferecendo movimentacao estilo shooter com WASD.
-            </p>
-            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Mercenary+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
-              Assistir video oficial
-            </a>
-          </article>
-
-          <article class="class-card">
-            <span class="class-tag">Inteligencia / Magia de Sangue</span>
-            <h3>Witch (Blood Mage)</h3>
-            <p>
-              Mestre das maldicoes e da magia de sangue (Blood Mage), sacrificando a propria vida para multiplicar dano critico e drenar inimigos.
-            </p>
-            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Witch+Blood+Mage+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
-              Assistir video oficial
-            </a>
-          </article>
+        <div class="hub-tabs-nav" role="tablist" aria-label="Secoes do Hub PoE 2">
+          <button
+            type="button"
+            role="tab"
+            id="tab-classes"
+            class="tab-btn"
+            aria-selected="true"
+            aria-controls="panel-classes"
+            data-tab="panel-classes"
+          >
+            Classes Novas 1.0
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-perdiveis"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-perdiveis"
+            data-tab="panel-perdiveis"
+          >
+            Perdiveis (Atos 1-6)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-builds"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-builds"
+            data-tab="panel-builds"
+          >
+            Builds (Maxroll)
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-liga"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-liga"
+            data-tab="panel-liga"
+          >
+            Liga 1.0 &amp; Links
+          </button>
         </div>
-      </div>
-    </section>
 
-    <!-- Secao 3: Seletor de Builds com Link para o Maxroll -->
-    <section id="builds" class="builds-section" aria-labelledby="builds-title">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="builds-title">Seletor de Builds (Maxroll)</h2>
-          <p>Filtre por classe e estilo de jogo para abrir os guias atualizados no Maxroll.</p>
-        </header>
+        <!-- ABA 1: CLASSES NOVAS EM PRIMEIRO PLANO COM VIDEOS OFICIAIS JA RODANDO -->
+        <section
+          id="panel-classes"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-classes"
+        >
+          <header class="panel-header">
+            <h2>Duelist e Shadow: Trailers Oficiais da 1.0</h2>
+            <p>As duas novas classes jogaveis que estreiam na versao 1.0 com espadas, posturas, adagas, armadilhas e furtividade.</p>
+          </header>
 
-        <form id="build-selector-form" class="build-filter">
-          <div class="filter-group">
-            <label for="filter-class">Classe</label>
-            <select id="filter-class" name="class">
-              <option value="all">Todas as classes</option>
-              <option value="monk">Monk (Monge)</option>
-              <option value="sorceress">Sorceress (Feiticeira)</option>
-              <option value="mercenary">Mercenary (Mercenario)</option>
-              <option value="witch">Witch (Blood Mage)</option>
-              <option value="ranger">Ranger</option>
-              <option value="warrior">Warrior (Guerreiro)</option>
-            </select>
+          <div class="featured-classes-grid">
+            <!-- Card 1: The Duelist -->
+            <article class="featured-class-card">
+              <div class="video-frame">
+                <iframe
+                  src="https://www.youtube.com/embed/BwYNNQJO-AE?autoplay=1&mute=1&loop=1&playlist=BwYNNQJO-AE&controls=1&playsinline=1&rel=0"
+                  title="Trailer Oficial Duelist e Lancamento 1.0 Path of Exile 2"
+                  allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div class="card-body">
+                <div class="card-meta-row">
+                  <span class="class-badge">Novo no 1.0</span>
+                  <span class="class-tag">Forca / Destreza - Espadas &amp; Posturas</span>
+                </div>
+                <h3>The Duelist</h3>
+                <p>
+                  Mestre das espadas (uma mao, dual-wield ou duas maos) que alterna entre posturas dinamicas de combate, aparos (Parry) e combos encadeados para manter pressao constante.
+                </p>
+
+                <ul class="ascendancy-list" aria-label="Ascendencias do Duelist">
+                  <li>Gladiator (Max Block &amp; Sangramento)</li>
+                  <li>Slayer (Two-Hand &amp; Life Leech)</li>
+                  <li>Knight (Squire, Banners &amp; Carga Montada)</li>
+                </ul>
+
+                <div class="card-actions">
+                  <a href="https://www.youtube.com/watch?v=WMo3RYyr4vY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    Deep Dive Oficial
+                  </a>
+                  <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                    Builds no Maxroll
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: The Shadow -->
+            <article class="featured-class-card">
+              <div class="video-frame">
+                <iframe
+                  src="https://www.youtube.com/embed/FD-lo79LtAM?autoplay=1&mute=1&loop=1&playlist=FD-lo79LtAM&controls=1&playsinline=1&rel=0"
+                  title="Trailer Oficial The Shadow Path of Exile 2"
+                  allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div class="card-body">
+                <div class="card-meta-row">
+                  <span class="class-badge">Novo no 1.0</span>
+                  <span class="class-tag">Destreza / Inteligencia - Adagas &amp; Armadilhas</span>
+                </div>
+                <h3>The Shadow</h3>
+                <p>
+                  Especialista em furtividade (Stealth), emboscadas que potencializam golpes criticos de adaga, sombras que replicam ataques e 8 novas armadilhas (Traps) que detonam em cadeia.
+                </p>
+
+                <ul class="ascendancy-list" aria-label="Ascendencias do Shadow">
+                  <li>Assassin (Critico, Veneno &amp; Stealth)</li>
+                  <li>Infiltrator (Traps Encadeadas &amp; Sabotagem)</li>
+                </ul>
+
+                <div class="card-actions">
+                  <a href="https://www.youtube.com/watch?v=FD-lo79LtAM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    Assistir no YouTube
+                  </a>
+                  <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                    Builds no Maxroll
+                  </a>
+                </div>
+              </div>
+            </article>
           </div>
 
-          <div class="filter-group">
-            <label for="filter-focus">Foco da Build</label>
-            <select id="filter-focus" name="focus">
-              <option value="all">Qualquer foco</option>
-              <option value="starter">League Starter</option>
-              <option value="endgame">Endgame / Bossing</option>
-              <option value="clear">Map Clear Rapido</option>
-            </select>
+          <!-- Trailers Oficiais Complementares do 1.0 -->
+          <div class="subsection-block">
+            <h3 class="subsection-title">Trailers Oficiais da Versao 1.0</h3>
+            <div class="trailers-10-strip">
+              <article class="trailer-mini-card">
+                <span class="class-tag">Liga de Lancamento</span>
+                <h4>Conquerors of Wraeclast (Trailer Oficial)</h4>
+                <p>Veja o sistema de guerra entre faccoes, recrutamento de exercitos e conquista de mais de 100 castelos no Atlas.</p>
+                <a href="https://www.youtube.com/watch?v=NVLdP41VBfk" target="_blank" rel="noopener noreferrer" class="card-link">
+                  Abrir trailer oficial no YouTube
+                </a>
+              </article>
+
+              <article class="trailer-mini-card">
+                <span class="class-tag">Campanha Completa</span>
+                <h4>Atos 5 e 6: A Return to Oriath</h4>
+                <p>Os capitulos finais substituem os Interludes com 24 novas zonas, 18 chefes unicos e o cerco final a Oriath.</p>
+                <a href="https://www.youtube.com/watch?v=GiJ_2QdjoWg" target="_blank" rel="noopener noreferrer" class="card-link">
+                  Abrir trailer dos Atos 5 e 6
+                </a>
+              </article>
+            </div>
           </div>
 
-          <a id="maxroll-portal-link" href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            Abrir Guias no Maxroll
-          </a>
-        </form>
+          <!-- Elenco completo das outras 8 classes jogaveis no 1.0 -->
+          <div class="subsection-block">
+            <h3 class="subsection-title">Elenco Completo 1.0 (Outras 8 Classes Jogaveis)</h3>
+            <div class="roster-grid">
+              <article class="roster-card">
+                <span class="class-tag">INT - Magia de Sangue</span>
+                <h4>Witch (Blood Mage / Infernalist / Lich)</h4>
+                <p>Maldicoes, invocacoes sombrias e sacrificio de vida por dano critico massivo.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">DEX / INT - Bastoes</span>
+                <h4>Monk (Invoker / Acolyte of Chayula)</h4>
+                <p>Combate corpo a corpo rapido combinando combos elementais e caos.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">INT - Elemental</span>
+                <h4>Sorceress (Stormweaver / Chronomancer)</h4>
+                <p>Magias puras de raio, gelo e fogo com controle temporal de recarga.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">STR / DEX - Bestas</span>
+                <h4>Mercenary (Witchhunter / Gemling / Tactician)</h4>
+                <p>Bestas com municoes elementais, granadas e movimentacao estilo shooter.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">DEX - Arcos</span>
+                <h4>Ranger (Deadeye / Pathfinder)</h4>
+                <p>Alta velocidade de deslocamento, projeteis multiplos e frascos venenosos.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">STR - Macas &amp; Escudos</span>
+                <h4>Warrior (Titan / Warbringer / Smith of Kitava)</h4>
+                <p>Impactos pesados, atordoamento em area, totens e armadura bruta.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">DEX - Lancas</span>
+                <h4>Huntress (Amazon / Ritualist)</h4>
+                <p>Ataques hibridos com lancas arremessadas, aparo e rituais de sacrificio.</p>
+              </article>
+              <article class="roster-card">
+                <span class="class-tag">STR / INT - Metamorfose</span>
+                <h4>Druid (Shaman / Oracle)</h4>
+                <p>Transformacao em formas bestiais aliada a magias naturais da floresta.</p>
+              </article>
+            </div>
+          </div>
+        </section>
 
-        <div id="builds-list" class="builds-grid">
-          <article class="build-card" data-class="monk" data-focus="starter">
-            <span class="build-badge">League Starter</span>
-            <h3>Invoker Ice Strike Monk</h3>
-            <p>Alta velocidade de limpeza congelando grupos de monstros e excelente escalonamento contra chefes.</p>
-            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver guia no Maxroll
+        <!-- ABA 2: PERDIVEIS E ESCOLHAS PERMANENTES DA CAMPANHA -->
+        <section
+          id="panel-perdiveis"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-perdiveis"
+          hidden
+        >
+          <header class="panel-header">
+            <h2>Perdiveis e Buffs Permanentes da Campanha (Atos 1 a 6)</h2>
+            <p>Confira chefes opcionais, quests de atributos permanentes e alertas de escolhas que nao podem ser trocadas depois.</p>
+          </header>
+
+          <div class="missables-summary">
+            <div class="summary-stat">
+              <strong id="progress-counter">0 / 19</strong>
+              <span>Concluidos</span>
+            </div>
+            <div class="summary-stat">
+              <strong>+24 Pontos</strong>
+              <span>Passivos de Campanha</span>
+            </div>
+            <div class="summary-stat">
+              <strong>+100 Spirit</strong>
+              <span>Chefes Obrigatorios</span>
+            </div>
+            <div class="summary-stat">
+              <strong>2 Irreversiveis</strong>
+              <span>Atos 3 e 4 (Atencao)</span>
+            </div>
+          </div>
+
+          <div class="acts-grid">
+            <!-- Ato 1 -->
+            <article class="act-card">
+              <div class="act-card-header">
+                <h3>Ato 1 - Ogham</h3>
+                <span class="act-totals">+4 Passivos | +30 Spirit | +10% Cold Res</span>
+              </div>
+              <div class="missable-list">
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-beira">
+                  <span><strong>Clearfell:</strong> Matar <em>Beira of the Rotten Pack</em> -> +10% Cold Resistance</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-crowbell">
+                  <span><strong>Hunting Grounds:</strong> Matar <em>The Crowbell</em> -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-king">
+                  <span><strong>Freythorn:</strong> Rituais + <em>The King in the Mists</em> -> +30 Spirit + Spirit Gem</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-una">
+                  <span><strong>Ogham Farmlands:</strong> Entregar <em>Una's Lute</em> -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-renly">
+                  <span><strong>Ogham Village:</strong> Smithing Tools para Renly -> Libera <em>Salvaging Bench</em></span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a1-candlemass">
+                  <span><strong>Ogham Manor:</strong> Matar <em>Candlemass</em> (Psalm of Madness) -> +20 Vida Maxima</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Ato 2 -->
+            <article class="act-card">
+              <div class="act-card-header">
+                <h3>Ato 2 - Vastiri</h3>
+                <span class="act-totals">+4 Passivos | +10% Light Res | Reliquia</span>
+              </div>
+              <div class="missable-list">
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a2-kabala">
+                  <span><strong>Keth:</strong> Matar <em>Kabala, Constrictor Queen</em> -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a2-altar">
+                  <span><strong>Valley of the Titans:</strong> Entregar Reliquias Kabala &amp; Sun -> Escolha Charm (trocavel no altar)</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a2-deshar">
+                  <span><strong>Deshar:</strong> Entregar <em>Final Letter</em> para Shambrin -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a2-shrine">
+                  <span><strong>Spires of Deshar:</strong> Altar das Sisters of Garukhan -> +10% Lightning Resistance</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Ato 3 -->
+            <article class="act-card">
+              <div class="act-card-header">
+                <h3>Ato 3 - Utzaal</h3>
+                <span class="act-totals">+4 Passivos | +30 Spirit | +10% Fire Res</span>
+              </div>
+              <div class="missable-list">
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a3-silverfist">
+                  <span><strong>Jungle Ruins:</strong> Matar <em>Mighty Silverfist</em> -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a3-ignagduk">
+                  <span><strong>The Azak Bog:</strong> Matar <em>Ignagduk, The Bog Witch</em> -> +30 Spirit + Spirit Gem</span>
+                </label>
+                <label class="missable-item is-warning">
+                  <input type="checkbox" class="missable-check" data-buff="a3-venom">
+                  <span>
+                    <span class="tag-irreversible">IRREVERSIVEL</span>
+                    <strong>The Venom Crypts:</strong> Entregar Venom Vial a Servi -> 25% Stun Threshold OU 30% Ailment OU 25% Mana Regen
+                  </span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a3-blackjaw">
+                  <span><strong>Jiquani's Machinarium:</strong> Matar <em>Blackjaw</em> -> +10% Fire Resistance</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a3-reforge">
+                  <span><strong>The Molten Vault:</strong> Matar <em>Mektul</em> + falar com Oswald -> Libera <em>Reforging Bench</em></span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a3-heart">
+                  <span><strong>Aggorat / Utzaal:</strong> Dropar <em>Sacrificial Heart</em> e usar no altar -> +2 Pontos Passivos</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Ato 4 -->
+            <article class="act-card">
+              <div class="act-card-header">
+                <h3>Ato 4 - Ngakanu</h3>
+                <span class="act-totals">+4 Passivos | +5% Mana | Tatuagens</span>
+              </div>
+              <div class="missable-list">
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a4-mist">
+                  <span><strong>Journey's End:</strong> Quest <em>Dark Mists</em> (Omniphobia) -> +2 Pontos Passivos</span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a4-hinekora">
+                  <span><strong>Eye of Hinekora:</strong> Prestar respeito no Silent Hall -> +5% Mana Maxima</span>
+                </label>
+                <label class="missable-item is-warning">
+                  <input type="checkbox" class="missable-check" data-buff="a4-halls">
+                  <span>
+                    <span class="tag-irreversible">IRREVERSIVEL</span>
+                    <strong>Halls of the Dead:</strong> 3 Trials de Tatuagem (Tawhoa, Tasalio, Ngamahu) -> +5 Atributo OU +5% Resistencia
+                  </span>
+                </label>
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a4-yama">
+                  <span><strong>Trial of the Ancestors:</strong> Matar <em>Yama the White</em> -> +2 Pontos Passivos</span>
+                </label>
+              </div>
+            </article>
+
+            <!-- Atos 5 e 6 (1.0 Oriath) -->
+            <article class="act-card act-card-wide">
+              <div class="act-card-header">
+                <h3>Atos 5 e 6 - Retorno a Oriath (Novo na 1.0)</h3>
+                <span class="act-totals">Substituem os 3 Interludes (+8 Passivos | +40 Spirit restantes)</span>
+              </div>
+              <div class="missable-list">
+                <label class="missable-item">
+                  <input type="checkbox" class="missable-check" data-buff="a56-notes">
+                  <span>
+                    <span class="tag-new">PATCH 1.0</span>
+                    <strong>Atos 5 e 6 (24 novas areas / 18 chefes):</strong> Os 8 pontos passivos e os +40 Spirit que ficavam nos antigos Interludes foram movidos para missoes e chefes opcionais de Oriath. Fique atento a icones de estrela (+) no mapa de campanha!
+                  </span>
+                </label>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ABA 3: SELETOR DE BUILDS PARA O MAXROLL -->
+        <section
+          id="panel-builds"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-builds"
+          hidden
+        >
+          <header class="panel-header">
+            <h2>Seletor de Builds 1.0 (Maxroll)</h2>
+            <p>Escolha a classe e o objetivo da sua temporada para filtrar recomendacoes e abrir os guias atualizados no Maxroll.</p>
+          </header>
+
+          <form id="build-selector-form" class="build-filter">
+            <div class="filter-group">
+              <label for="filter-class">Classe</label>
+              <select id="filter-class" name="class">
+                <option value="all">Todas as classes</option>
+                <option value="duelist">Duelist (Novo 1.0)</option>
+                <option value="shadow">Shadow (Novo 1.0)</option>
+                <option value="witch">Witch (Blood Mage)</option>
+                <option value="ranger">Ranger</option>
+                <option value="monk">Monk</option>
+                <option value="sorceress">Sorceress</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-focus">Foco da Build</label>
+              <select id="filter-focus" name="focus">
+                <option value="all">Qualquer foco</option>
+                <option value="starter">League Starter</option>
+                <option value="endgame">Endgame / Bossing</option>
+                <option value="clear">Map Clear Rapido</option>
+              </select>
+            </div>
+
+            <a id="maxroll-portal-link" href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Abrir Tier List 1.0 no Maxroll
             </a>
-          </article>
+          </form>
 
-          <article class="build-card" data-class="sorceress" data-focus="clear">
-            <span class="build-badge">Map Clear Rapido</span>
-            <h3>Stormweaver Spark / Lightning</h3>
-            <p>Cobertura de tela inteira com projeteis eletricos e sinergia forte com escudo de energia.</p>
-            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver guia no Maxroll
-            </a>
-          </article>
+          <div id="builds-list" class="builds-grid">
+            <article class="build-card" data-class="duelist" data-focus="starter">
+              <div class="card-meta-row">
+                <span class="build-badge">League Starter</span>
+                <span class="class-tag">Duelist - Gladiator</span>
+              </div>
+              <h3>Blood Stance Sword &amp; Bleed Gladiator</h3>
+              <p>Alternancia fluida entre Blood Stance e Parry com alta sobrevivencia por bloqueio maximo desde o Ato 1.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
 
-          <article class="build-card" data-class="mercenary" data-focus="endgame">
-            <span class="build-badge">Endgame / Bossing</span>
-            <h3>Witchhunter Galvanic Crossbow</h3>
-            <p>Dano explosivo de alvo unico alternando municoes elementais e explosoes em cadeia.</p>
-            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver guia no Maxroll
-            </a>
-          </article>
+            <article class="build-card" data-class="duelist" data-focus="endgame">
+              <div class="card-meta-row">
+                <span class="build-badge">Endgame / Bossing</span>
+                <span class="class-tag">Duelist - Knight</span>
+              </div>
+              <h3>Knight Squire &amp; Banners Two-Hand</h3>
+              <p>Escala dano fisico pesado com espadas de duas maos, auras de estandarte e investidas montadas.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
 
-          <article class="build-card" data-class="witch" data-focus="endgame">
-            <span class="build-badge">Endgame / Bossing</span>
-            <h3>Blood Mage Crit Hexblast</h3>
-            <p>Sacrifica vida maxima por taxa de critico extrema, explodindo maldicoes em chefes de mapa e pinaculos.</p>
-            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ver guia no Maxroll
-            </a>
-          </article>
-        </div>
-      </div>
-    </section>
+            <article class="build-card" data-class="shadow" data-focus="endgame">
+              <div class="card-meta-row">
+                <span class="build-badge">Endgame / Bossing</span>
+                <span class="class-tag">Shadow - Assassin</span>
+              </div>
+              <h3>Ambush Viper Strike Dagger Assassin</h3>
+              <p>Entra em Stealth, aplica ataques de Ambush com critico garantido e derrete chefes com veneno em cadeia.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
 
-    <!-- Secao 4: Noticias e Patch Notes -->
-    <section id="noticias" class="news-section" aria-labelledby="news-title">
-      <div class="container">
-        <header class="section-header">
-          <h2 id="news-title">Ultimas Noticias de Path of Exile 2</h2>
-          <p>Resumo rapido das atualizacoes, dev manifests e novidades da temporada.</p>
-        </header>
+            <article class="build-card" data-class="shadow" data-focus="starter">
+              <div class="card-meta-row">
+                <span class="build-badge">League Starter</span>
+                <span class="class-tag">Shadow - Infiltrator</span>
+              </div>
+              <h3>Chain Fire &amp; Gas Trap Infiltrator</h3>
+              <p>Combo de armadilhas de gas e fogo detonadas em sequencia segura sem precisar se expor corpo a corpo.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
 
-        <div class="news-grid">
-          <article class="news-card">
-            <time datetime="2026-12-05">05 Dez 2026</time>
-            <h3>Notas de Balanceamento e Ajustes no Atlas</h3>
-            <p>Resumo das mudancas recentes em densidade de monstros, recompensas de mapas e ajustes nas ascendencias.</p>
-            <a href="https://pathofexile2.com/news" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ler anuncio oficial
-            </a>
-          </article>
+            <article class="build-card" data-class="witch" data-focus="endgame">
+              <div class="card-meta-row">
+                <span class="build-badge">Endgame / Bossing</span>
+                <span class="class-tag">Witch - Blood Mage</span>
+              </div>
+              <h3>Blood Mage Crit Hexblast</h3>
+              <p>Sacrifica vida maxima por multiplicadores de critico extremos e explosoes de maldicao em mapas T15+.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
 
-          <article class="news-card">
-            <time datetime="2026-11-28">28 Nov 2026</time>
-            <h3>Previa de Novas Habilidades e Suportes</h3>
-            <p>Confira as gemas de suporte reveladas pela equipe de desenvolvimento e o impacto esperado no meta.</p>
-            <a href="https://pathofexile2.com/news" target="_blank" rel="noopener noreferrer" class="card-link">
-              Ler anuncio oficial
-            </a>
-          </article>
-        </div>
+            <article class="build-card" data-class="ranger" data-focus="clear">
+              <div class="card-meta-row">
+                <span class="build-badge">Map Clear Rapido</span>
+                <span class="class-tag">Ranger - Deadeye</span>
+              </div>
+              <h3>Ice Shot Deadeye Speed Mapper</h3>
+              <p>Alta velocidade de movimento congelando telas inteiras para farmar castelos e mapas da liga Conquerors.</p>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver guia no Maxroll
+              </a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ABA 4: RESUMO DA LIGA 1.0 E LINKS UTEIS -->
+        <section
+          id="panel-liga"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-liga"
+          hidden
+        >
+          <header class="panel-header">
+            <h2>Conquerors of Wraeclast &amp; Mudancas Criticas do 1.0</h2>
+            <p>O que muda na pratica para quem vai jogar o lancamento gratuito em 11 de Dezembro.</p>
+          </header>
+
+          <div class="news-grid">
+            <article class="news-card">
+              <time datetime="2026-12-11">11 Dez 2026 - 16:00 BRT</time>
+              <h3>Lancamento Free-to-Play &amp; Pre-Load</h3>
+              <p>Path of Exile 2 sai oficialmente do Early Access e fica gratuito para todos. Os servidores entram em manutencao 12h antes (04:00 BRT) para download da 1.0.</p>
+              <a href="https://pathofexile2.com/news/683" target="_blank" rel="noopener noreferrer" class="card-link">
+                Ver anuncio oficial
+              </a>
+            </article>
+
+            <article class="news-card">
+              <span class="class-tag">Mecanica de Liga</span>
+              <h3>Guerra de Faccoes e +100 Castelos</h3>
+              <p>Recrute tropas, defenda fortalezas, envie comandantes para limpar mapas no Atlas e dispute controle territorial na liga Conquerors of Wraeclast.</p>
+              <a href="https://www.youtube.com/watch?v=NVLdP41VBfk" target="_blank" rel="noopener noreferrer" class="card-link">
+                Assistir trailer da liga
+              </a>
+            </article>
+
+            <article class="news-card">
+              <span class="class-tag">Campanha &amp; Endgame</span>
+              <h3>Fim dos Interludes + Rework do Atlas</h3>
+              <p>Os Atos 5 e 6 em Oriath completam os 6 atos da campanha sem repeticao de dificuldade. A arvore do Atlas ficou mais enxuta e poderosa.</p>
+              <a href="https://www.youtube.com/watch?v=GiJ_2QdjoWg" target="_blank" rel="noopener noreferrer" class="card-link">
+                Assistir trailer de Oriath
+              </a>
+            </article>
+
+            <article class="news-card">
+              <span class="class-tag">Balanceamento 1.0</span>
+              <h3>Rework de Critico, Death Recap &amp; +40 Uniques</h3>
+              <p>Chance de critico foi rebalanceada na arvore (agora com mais soquetes de Joias), alem de resumo detalhado de morte (Death Recap) e 70+ Uniques retrabalhados.</p>
+              <a href="https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes" target="_blank" rel="noopener noreferrer" class="card-link">
+                Resumo dos Patch Notes no Maxroll
+              </a>
+            </article>
+          </div>
+
+          <div class="subsection-block">
+            <h3 class="subsection-title">Atalhos Rapidos de League Start</h3>
+            <div class="tools-grid">
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="tool-card">
+                <strong>Maxroll PoE 2</strong>
+                <span>Build Guides, Tier List e Leveling 1.0</span>
+              </a>
+              <a href="https://poe2db.tw/us/" target="_blank" rel="noopener noreferrer" class="tool-card">
+                <strong>PoE2DB 1.0</strong>
+                <span>Banco de gemas, itens, chefes e mods</span>
+              </a>
+              <a href="https://pathofexile2.com/community/patch-notes" target="_blank" rel="noopener noreferrer" class="tool-card">
+                <strong>Patch Notes Oficiais</strong>
+                <span>Notas completas 1.0.0 da Grinding Gear Games</span>
+              </a>
+              <a href="https://www.pathofexile.com/trade2" target="_blank" rel="noopener noreferrer" class="tool-card">
+                <strong>PoE 2 Trade Oficial</strong>
+                <span>Busca de itens e trocas em tempo real</span>
+              </a>
+              <a href="https://www.filterblade.xyz/?game=Poe2" target="_blank" rel="noopener noreferrer" class="tool-card">
+                <strong>FilterBlade PoE 2</strong>
+                <span>Loot filter atualizado para o lancamento 1.0</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
   </main>
 
-  <!-- Rodape com referencias externas e aviso de projeto nao oficial -->
+  <!-- Rodape compacto -->
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>Exile Hub PoE 2 - Projeto de estudo frontend desenvolvido passo a passo.</p>
+      <p>Exile Hub PoE 2 // 1.0 - Projeto de estudo frontend desenvolvido passo a passo.</p>
       <ul class="footer-links">
         <li><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer">Site Oficial PoE 2</a></li>
         <li><a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer">Maxroll PoE 2</a></li>
-        <li><a href="https://poe2db.tw/" target="_blank" rel="noopener noreferrer">PoE2DB</a></li>
+        <li><a href="https://poe2db.tw/us/" target="_blank" rel="noopener noreferrer">PoE2DB</a></li>
       </ul>
       <p class="footer-disclaimer">
         Fan-site nao oficial sem vinculo com a Grinding Gear Games.
