@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exile Hub PoE 2 - Contador, Classes, Builds e Noticias</title>
+  <meta name="description" content="Acompanhe a contagem regressiva da proxima liga de Path of Exile 2, conheca as novas classes com videos oficiais, filtre builds no Maxroll e confira as ultimas noticias.">
+
+  <!-- Open Graph basico para compartilhamento em redes sociais e Discord -->
+  <meta property="og:title" content="Exile Hub PoE 2 - Contador, Classes, Builds e Noticias">
+  <meta property="og:description" content="Contador da nova liga, guia das classes jogaveis, seletor de builds para o Maxroll e noticias de Path of Exile 2.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon minimalista em SVG inline (sem requisicao extra e sem 404) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0606'/%3E%3Cpath d='M32 8L54 32L32 56L10 32Z' fill='%23991b22' stroke='%23dc262f' stroke-width='3'/%3E%3Cpath d='M32 18L42 32L32 46L22 32Z' fill='%230b0606'/%3E%3C/svg%3E">
+
+  <!-- Tipografia Google Fonts: Cinzel (titulos dark fantasy) + Plus Jakarta Sans (leitura limpa) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Cabecalho principal com marca e navegacao por ancoras -->
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="#topo" class="brand-logo">Exile Hub <span>PoE 2</span></a>
+
+      <nav class="main-nav" aria-label="Navegacao principal">
+        <ul class="nav-list">
+          <li><a href="#contador">Contador</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#builds">Builds</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- Secao 1: Hero com Contador Regressivo -->
+    <section id="contador" class="hero-section" aria-labelledby="hero-title">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Path of Exile 2 - Preparacao para o Proximo Evento</p>
+        <h1 id="hero-title">Contagem Regressiva para a Nova Liga de Wraeclast</h1>
+        <p class="hero-subtitle">
+          Organize sua build antes do lancamento, assista aos showcases oficiais das classes e acompanhe os patch notes sem ruido.
+        </p>
+
+        <div class="countdown-box" role="timer" aria-live="polite" aria-label="Tempo restante para o evento">
+          <div class="countdown-item">
+            <span id="days" class="countdown-number">14</span>
+            <span class="countdown-label">Dias</span>
+          </div>
+          <div class="countdown-item">
+            <span id="hours" class="countdown-number">08</span>
+            <span class="countdown-label">Horas</span>
+          </div>
+          <div class="countdown-item">
+            <span id="minutes" class="countdown-number">42</span>
+            <span class="countdown-label">Minutos</span>
+          </div>
+          <div class="countdown-item">
+            <span id="seconds" class="countdown-number">19</span>
+            <span class="countdown-label">Segundos</span>
+          </div>
+        </div>
+
+        <p class="countdown-target">
+          Inicio previsto: <time datetime="2027-01-15T16:00:00-03:00">15 de Janeiro de 2027, as 16:00 (BRT)</time>
+        </p>
+
+        <div class="hero-actions">
+          <a href="#classes" class="btn btn-primary">Ver Classes Novas</a>
+          <a href="#builds" class="btn btn-secondary">Escolher Build</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao 2: Classes Novas / Jogaveis com Video Oficial -->
+    <section id="classes" class="classes-section" aria-labelledby="classes-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="classes-title">Classes em Destaque</h2>
+          <p>Conheca o estilo de combate de cada classe e confira a apresentacao oficial da Grinding Gear Games.</p>
+        </header>
+
+        <div class="classes-grid">
+          <article class="class-card">
+            <span class="class-tag">Destreza / Inteligencia</span>
+            <h3>Monk (Monge)</h3>
+            <p>
+              Especialista em combate corpo a corpo agil com bastoes (Quarterstaves), combinando golpes elementais de gelo, raio e alta mobilidade.
+            </p>
+            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Monk+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
+              Assistir video oficial
+            </a>
+          </article>
+
+          <article class="class-card">
+            <span class="class-tag">Inteligencia</span>
+            <h3>Sorceress (Feiticeira)</h3>
+            <p>
+              Focada em magias elementais puras de fogo, gelo e raio, permitindo encadear habilidades de controle de grupo e dano em area.
+            </p>
+            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Sorceress+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
+              Assistir video oficial
+            </a>
+          </article>
+
+          <article class="class-card">
+            <span class="class-tag">Forca / Destreza</span>
+            <h3>Mercenary (Mercenario)</h3>
+            <p>
+              Classe tatica armada com bestas (Crossbows) e tipos variados de municao, oferecendo movimentacao estilo shooter com WASD.
+            </p>
+            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Mercenary+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
+              Assistir video oficial
+            </a>
+          </article>
+
+          <article class="class-card">
+            <span class="class-tag">Inteligencia / Magia de Sangue</span>
+            <h3>Witch (Blood Mage)</h3>
+            <p>
+              Mestre das maldicoes e da magia de sangue (Blood Mage), sacrificando a propria vida para multiplicar dano critico e drenar inimigos.
+            </p>
+            <a href="https://www.youtube.com/results?search_query=Path+of+Exile+2+Witch+Blood+Mage+gameplay+official" target="_blank" rel="noopener noreferrer" class="card-link">
+              Assistir video oficial
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao 3: Seletor de Builds com Link para o Maxroll -->
+    <section id="builds" class="builds-section" aria-labelledby="builds-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="builds-title">Seletor de Builds (Maxroll)</h2>
+          <p>Filtre por classe e estilo de jogo para abrir os guias atualizados no Maxroll.</p>
+        </header>
+
+        <form id="build-selector-form" class="build-filter">
+          <div class="filter-group">
+            <label for="filter-class">Classe</label>
+            <select id="filter-class" name="class">
+              <option value="all">Todas as classes</option>
+              <option value="monk">Monk (Monge)</option>
+              <option value="sorceress">Sorceress (Feiticeira)</option>
+              <option value="mercenary">Mercenary (Mercenario)</option>
+              <option value="witch">Witch (Blood Mage)</option>
+              <option value="ranger">Ranger</option>
+              <option value="warrior">Warrior (Guerreiro)</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="filter-focus">Foco da Build</label>
+            <select id="filter-focus" name="focus">
+              <option value="all">Qualquer foco</option>
+              <option value="starter">League Starter</option>
+              <option value="endgame">Endgame / Bossing</option>
+              <option value="clear">Map Clear Rapido</option>
+            </select>
+          </div>
+
+          <a id="maxroll-portal-link" href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Abrir Guias no Maxroll
+          </a>
+        </form>
+
+        <div id="builds-list" class="builds-grid">
+          <article class="build-card" data-class="monk" data-focus="starter">
+            <span class="build-badge">League Starter</span>
+            <h3>Invoker Ice Strike Monk</h3>
+            <p>Alta velocidade de limpeza congelando grupos de monstros e excelente escalonamento contra chefes.</p>
+            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ver guia no Maxroll
+            </a>
+          </article>
+
+          <article class="build-card" data-class="sorceress" data-focus="clear">
+            <span class="build-badge">Map Clear Rapido</span>
+            <h3>Stormweaver Spark / Lightning</h3>
+            <p>Cobertura de tela inteira com projeteis eletricos e sinergia forte com escudo de energia.</p>
+            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ver guia no Maxroll
+            </a>
+          </article>
+
+          <article class="build-card" data-class="mercenary" data-focus="endgame">
+            <span class="build-badge">Endgame / Bossing</span>
+            <h3>Witchhunter Galvanic Crossbow</h3>
+            <p>Dano explosivo de alvo unico alternando municoes elementais e explosoes em cadeia.</p>
+            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ver guia no Maxroll
+            </a>
+          </article>
+
+          <article class="build-card" data-class="witch" data-focus="endgame">
+            <span class="build-badge">Endgame / Bossing</span>
+            <h3>Blood Mage Crit Hexblast</h3>
+            <p>Sacrifica vida maxima por taxa de critico extrema, explodindo maldicoes em chefes de mapa e pinaculos.</p>
+            <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ver guia no Maxroll
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao 4: Noticias e Patch Notes -->
+    <section id="noticias" class="news-section" aria-labelledby="news-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="news-title">Ultimas Noticias de Path of Exile 2</h2>
+          <p>Resumo rapido das atualizacoes, dev manifests e novidades da temporada.</p>
+        </header>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <time datetime="2026-12-05">05 Dez 2026</time>
+            <h3>Notas de Balanceamento e Ajustes no Atlas</h3>
+            <p>Resumo das mudancas recentes em densidade de monstros, recompensas de mapas e ajustes nas ascendencias.</p>
+            <a href="https://pathofexile2.com/news" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ler anuncio oficial
+            </a>
+          </article>
+
+          <article class="news-card">
+            <time datetime="2026-11-28">28 Nov 2026</time>
+            <h3>Previa de Novas Habilidades e Suportes</h3>
+            <p>Confira as gemas de suporte reveladas pela equipe de desenvolvimento e o impacto esperado no meta.</p>
+            <a href="https://pathofexile2.com/news" target="_blank" rel="noopener noreferrer" class="card-link">
+              Ler anuncio oficial
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodape com referencias externas e aviso de projeto nao oficial -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Exile Hub PoE 2 - Projeto de estudo frontend desenvolvido passo a passo.</p>
+      <ul class="footer-links">
+        <li><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer">Site Oficial PoE 2</a></li>
+        <li><a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer">Maxroll PoE 2</a></li>
+        <li><a href="https://poe2db.tw/" target="_blank" rel="noopener noreferrer">PoE2DB</a></li>
+      </ul>
+      <p class="footer-disclaimer">
+        Fan-site nao oficial sem vinculo com a Grinding Gear Games.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
