@@ -33,6 +33,7 @@
           <li><a href="#hub-workspace" data-tab-link="panel-perdiveis">Perdiveis</a></li>
           <li><a href="#hub-workspace" data-tab-link="panel-builds">Builds</a></li>
           <li><a href="#hub-workspace" data-tab-link="panel-liga">Liga 1.0</a></li>
+          <li><a href="#hub-workspace" data-tab-link="panel-sobre">Quem Somos</a></li>
           <li>
             <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="nav-cta">
               Maxroll 1.0
@@ -81,7 +82,7 @@
       </div>
     </section>
 
-    <!-- Area principal com Abas: Classes Novas (primeiro plano), Perdiveis, Builds e Liga 1.0 -->
+    <!-- Area principal com Abas: Classes Novas (primeiro plano), Perdiveis, Builds, Liga 1.0 e Quem Somos -->
     <section id="hub-workspace" class="hub-workspace" aria-label="Conteudo principal de Path of Exile 2">
       <div class="container">
         <div class="hub-tabs-nav" role="tablist" aria-label="Secoes do Hub PoE 2">
@@ -128,6 +129,17 @@
             data-tab="panel-liga"
           >
             Liga 1.0 &amp; Links
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-sobre"
+            class="tab-btn"
+            aria-selected="false"
+            aria-controls="panel-sobre"
+            data-tab="panel-sobre"
+          >
+            Quem Somos &amp; Cafe
           </button>
         </div>
 
@@ -309,7 +321,7 @@
 
           <div class="missables-summary">
             <div class="summary-stat">
-              <strong id="progress-counter">0 / 19</strong>
+              <strong id="progress-counter">0 / 21</strong>
               <span>Concluidos</span>
             </div>
             <div class="summary-stat">
@@ -324,6 +336,15 @@
               <strong>2 Irreversiveis</strong>
               <span>Atos 3 e 4 (Atencao)</span>
             </div>
+          </div>
+
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-track" aria-hidden="true">
+              <div id="missables-progress-bar" class="progress-bar-fill"></div>
+            </div>
+            <button type="button" id="reset-missables" class="btn btn-secondary btn-sm">
+              Zerar checklist
+            </button>
           </div>
 
           <div class="acts-grid">
@@ -514,6 +535,8 @@
             </a>
           </form>
 
+          <p id="builds-count" class="builds-count" aria-live="polite">Mostrando 6 de 6 builds para a 1.0</p>
+
           <div id="builds-list" class="builds-grid">
             <article class="build-card" data-class="duelist" data-focus="starter">
               <div class="card-meta-row">
@@ -586,6 +609,18 @@
                 Ver guia no Maxroll
               </a>
             </article>
+          </div>
+
+          <div id="builds-empty" class="empty-state" hidden>
+            <p>Nenhuma build cadastrada para essa combinacao ainda.</p>
+            <div class="card-actions">
+              <button type="button" id="reset-builds-filter" class="btn btn-secondary">
+                Mostrar todas as builds
+              </button>
+              <a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Buscar direto no Maxroll
+              </a>
+            </div>
           </div>
         </section>
 
@@ -666,19 +701,92 @@
             </div>
           </div>
         </section>
+
+        <!-- ABA 5: QUEM SOMOS & ME PAGUE UM CAFE (PIX) -->
+        <section
+          id="panel-sobre"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-sobre"
+          hidden
+        >
+          <header class="panel-header">
+            <h2>Quem Somos &amp; Apoie o Projeto</h2>
+            <p>Um hub rapido e gratuito feito de jogador para jogador, sem anuncios e focado no essencial para a 1.0.</p>
+          </header>
+
+          <div class="about-grid">
+            <article class="about-card">
+              <div class="card-meta-row">
+                <span class="class-badge">Desenvolvedor &amp; Criador</span>
+                <span class="class-tag">Ciencia da Computacao</span>
+              </div>
+              <h3>Leonardo Martins (Ieozin)</h3>
+              <p>
+                Estudante de Ciencia da Computacao criando interfaces web rapidas, organizadas e funcionais para a comunidade de Path of Exile 2 e projetos reais.
+              </p>
+
+              <ul class="ascendancy-list" aria-label="Tecnologias usadas no hub">
+                <li>HTML5 Semantico</li>
+                <li>CSS3 Mobile-First</li>
+                <li>JavaScript Puro</li>
+                <li>LocalStorage Offline</li>
+              </ul>
+
+              <div class="card-actions">
+                <a href="https://github.com/Ieozin" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  GitHub: github.com/Ieozin
+                </a>
+                <a href="https://github.com/Ieozin/estudos-web-frontend" target="_blank" rel="noopener noreferrer" class="card-link">
+                  Ver codigo-fonte do projeto
+                </a>
+              </div>
+            </article>
+
+            <article class="support-card">
+              <div class="card-meta-row">
+                <span class="class-badge">Apoio Voluntario</span>
+                <span class="class-tag">100% Gratis &amp; Sem Anuncios</span>
+              </div>
+              <h3>Me pague um cafe (Pix)</h3>
+              <p>
+                Este hub e totalmente gratuito e feito para ajudar exilados no League Start. Se a lista de perdiveis ou o painel de builds te salvou tempo em Wraeclast, considere pagar um cafe!
+              </p>
+
+              <div class="pix-box">
+                <span class="pix-label">Chave Pix Aleatoria:</span>
+                <code class="pix-key" id="pix-key-main">8ea99ebd-764c-4f0c-8f4e-31fa0cfc0a93</code>
+                <div class="pix-actions">
+                  <button type="button" class="btn btn-primary btn-copy-pix" data-pix="8ea99ebd-764c-4f0c-8f4e-31fa0cfc0a93">
+                    Copiar Chave Pix
+                  </button>
+                </div>
+                <p class="copy-feedback" aria-live="polite"></p>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
   </main>
 
-  <!-- Rodape compacto -->
+  <!-- Rodape compacto com GitHub e atalho rapido do Pix -->
   <footer class="site-footer">
     <div class="container footer-content">
-      <p>Exile Hub PoE 2 // 1.0 - Projeto de estudo frontend desenvolvido passo a passo.</p>
+      <p>Exile Hub PoE 2 // 1.0 - Desenvolvido por Leonardo Martins (Ieozin).</p>
       <ul class="footer-links">
+        <li><a href="https://github.com/Ieozin" target="_blank" rel="noopener noreferrer">GitHub (Ieozin)</a></li>
         <li><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer">Site Oficial PoE 2</a></li>
         <li><a href="https://maxroll.gg/poe2/build-guides" target="_blank" rel="noopener noreferrer">Maxroll PoE 2</a></li>
         <li><a href="https://poe2db.tw/us/" target="_blank" rel="noopener noreferrer">PoE2DB</a></li>
       </ul>
+      <div class="footer-support">
+        <span>Me pague um cafe (Pix):</span>
+        <code class="pix-key-inline">8ea99ebd-764c-4f0c-8f4e-31fa0cfc0a93</code>
+        <button type="button" class="btn-pix-inline btn-copy-pix" data-pix="8ea99ebd-764c-4f0c-8f4e-31fa0cfc0a93">
+          Copiar Pix
+        </button>
+      </div>
       <p class="footer-disclaimer">
         Fan-site nao oficial sem vinculo com a Grinding Gear Games.
       </p>

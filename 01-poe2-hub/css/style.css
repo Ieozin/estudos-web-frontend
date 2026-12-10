@@ -730,7 +730,156 @@ ul {
   color: var(--blood-400);
 }
 
-/* 10. Aba 4: Atalhos Rapidos & Footer */
+/* 10. Aba 4 & Aba 5: Atalhos Rapidos, Quem Somos, Pix & Footer */
+.btn-sm {
+  min-height: 36px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
+}
+
+.progress-bar-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.progress-bar-track {
+  flex: 1 1 220px;
+  height: 10px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--blood-700), var(--blood-400));
+  transition: width 0.25s ease;
+}
+
+.missable-item.is-done {
+  opacity: 0.62;
+  border-color: hsla(142, 45%, 45%, 0.28);
+}
+
+.missable-item.is-done span {
+  text-decoration: line-through;
+  text-decoration-color: hsla(18, 20%, 85%, 0.45);
+}
+
+.builds-count {
+  margin-bottom: 1rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.empty-state {
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background-color: var(--bg-surface);
+  border: 1px dashed var(--border-blood);
+  border-radius: var(--radius-md);
+}
+
+.empty-state p {
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+}
+
+.empty-state .card-actions {
+  justify-content: center;
+}
+
+.countdown-box.is-live .countdown-item {
+  border-color: var(--blood-400);
+  box-shadow: 0 0 22px hsla(358, 80%, 48%, 0.35);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.35rem;
+}
+
+.about-card,
+.support-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  background: linear-gradient(180deg, var(--bg-elevated), var(--bg-surface));
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.support-card {
+  border-color: var(--border-blood);
+  border-top: 2px solid var(--blood-500);
+  background: linear-gradient(180deg, hsla(356, 48%, 10%, 0.72), var(--bg-surface));
+}
+
+.about-card h3,
+.support-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.55rem;
+}
+
+.about-card p,
+.support-card p {
+  font-size: 0.94rem;
+  margin-bottom: 1.1rem;
+}
+
+.pix-box {
+  margin-top: auto;
+  padding: 1rem;
+  background: hsla(0, 12%, 4%, 0.78);
+  border: 1px solid var(--border-blood);
+  border-radius: var(--radius-md);
+}
+
+.pix-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.45rem;
+}
+
+.pix-key {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  margin-bottom: 0.85rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.pix-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.copy-feedback {
+  margin-top: 0.55rem;
+  margin-bottom: 0;
+  min-height: 1.25em;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: hsl(142, 65%, 64%);
+}
+
 .tool-card {
   display: flex;
   flex-direction: column;
@@ -770,6 +919,44 @@ ul {
 
 .footer-links a:hover {
   color: var(--blood-400);
+}
+
+.footer-support {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding-top: 0.25rem;
+  color: var(--text-secondary);
+}
+
+.pix-key-inline {
+  padding: 0.22rem 0.5rem;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.btn-pix-inline {
+  padding: 0.28rem 0.65rem;
+  background-color: var(--blood-700);
+  color: var(--text-primary);
+  border: 1px solid var(--border-blood);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-pix-inline:hover {
+  background-color: var(--blood-500);
+  border-color: var(--blood-400);
 }
 
 .footer-disclaimer {
@@ -814,6 +1001,12 @@ ul {
 
   .act-card-wide {
     grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 820px) {
+  .about-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
